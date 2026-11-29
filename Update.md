@@ -1,7 +1,7 @@
 # 鹏友助手 · 更新日志
 
-「鹏友助手」包名 `com.Sora.XPHelper`；作为独立应用安装，不覆盖1.2X版及以下旧应用且不自动迁移私有数据。
-更新与下载前往项目releases：https://github.com/Kasugano-Soras/XPHelper/releases
+「鹏友助手」包名 `com.Sora.XPHelper`；作为独立应用安装，不覆盖1.2X版及以下旧应用且不自动迁移私有数据。  
+ 更新与下载前往项目releases：https://github.com/Kasugano-Soras/XPHelper/releases
 
 > 1.2及以下版本基于焕芯8295P_车友群内杭州-625e-已换芯片大佬分享的 `小鹏p7安装器.apk`反编译而来
 旧版修复了Apple设备无法正常使用，APK文件在选择器内置灰，软件界面的文件管理无法看到目录所有文件的问题，方便作者自己使用。
