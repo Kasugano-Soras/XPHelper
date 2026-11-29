@@ -9,16 +9,13 @@
 </div>
 
 ## 功能
+#方便的传输APK到车机以及进入维护模式，免去执行命令的复杂过程。
 - 扫码传输或使用[LocalSend](https://github.com/localsend/localsend/)接收文件：手机选择文件发送到车机，车机确认后接收，并显示进度和速度。
 - 浏览下载：内置浏览器或粘贴 APK 链接下载，支持查看进度、取消、重试；下载完成后校验安装包。
 - 安装包管理增强：显示未安装、已安装或可更新，支持搜索、筛选和版本比较；安装后核验结果，也能识别 `.apk.1` 等后缀。
 - 集成车机调试模式、检查模式、大屏诊断模式快捷入口
 - 实时显示ADB、TCP和OTA状态。可屏蔽或恢复车机对 OTA 更新的检查与提示。
-<img width="2400" height="1200" alt="1" src="https://github.com/user-attachments/assets/597e4c1b-a721-41fe-b28c-625cd7b2d12f" />
-<img width="2400" height="1200" alt="2" src="https://github.com/user-attachments/assets/2e87ed37-551c-4f6a-9908-77eb71f6ae02" />
-<img width="2400" height="1200" alt="3" src="https://github.com/user-attachments/assets/bc3d4abb-b8e9-4252-973f-76724ce2e50b" />
-<img width="2400" height="1200" alt="4" src="https://github.com/user-attachments/assets/7def4ac1-3fa8-40b4-9022-b9a9326b6bd1" />
-<img width="2400" height="1200" alt="5" src="https://github.com/user-attachments/assets/1fc8aac2-5bb1-468a-a8bb-6a26613c91f7" />
+
 ## 下载与安装
 
 打开车辆的ADB功能。从 [GitHub Releases](https://github.com/Kasugano-Soras/XPHelper/releases) 下载 APK，放入车机 Download 目录后，在ADB窗口输入
@@ -37,6 +34,13 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 软件在小鹏 P7（SA8295P）焕芯版上测试通过，车机软件版本为天玑XOS 5.10.6.8902  
 
 理论上支持所有搭载天玑XOS 5系统的大屏使用  
+
+## 功能演示
+<img width="2400" height="1200" alt="1" src="https://github.com/user-attachments/assets/597e4c1b-a721-41fe-b28c-625cd7b2d12f" />
+<img width="2400" height="1200" alt="2" src="https://github.com/user-attachments/assets/2e87ed37-551c-4f6a-9908-77eb71f6ae02" />
+<img width="2400" height="1200" alt="3" src="https://github.com/user-attachments/assets/bc3d4abb-b8e9-4252-973f-76724ce2e50b" />
+<img width="2400" height="1200" alt="4" src="https://github.com/user-attachments/assets/7def4ac1-3fa8-40b4-9022-b9a9326b6bd1" />
+<img width="2400" height="1200" alt="5" src="https://github.com/user-attachments/assets/1fc8aac2-5bb1-468a-a8bb-6a26613c91f7" />
 
 ## 免责声明  
 
