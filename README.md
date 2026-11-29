@@ -8,8 +8,10 @@
   [![License](https://img.shields.io/badge/license-GPL--3.0-green.svg?style=flat-square)](LICENSE)
 </div>
 
-## 功能
-#方便的传输APK到车机以及进入维护模式，免去执行命令的复杂过程。
+## 功能  
+
+### 方便的传输APK到车机以及进入维护模式，免去执行命令的复杂过程。  
+
 - 扫码传输或使用[LocalSend](https://github.com/localsend/localsend/)接收文件：手机选择文件发送到车机，车机确认后接收，并显示进度和速度。
 - 浏览下载：内置浏览器或粘贴 APK 链接下载，支持查看进度、取消、重试；下载完成后校验安装包。
 - 安装包管理增强：显示未安装、已安装或可更新，支持搜索、筛选和版本比较；安装后核验结果，也能识别 `.apk.1` 等后缀。
