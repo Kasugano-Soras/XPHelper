@@ -27,8 +27,6 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 > `XPHelper-2.0.apk` 替换成实际文件名。
 车机会弹出确认安装选项，选择继续，安装完成后点击打开，根据提示授予ADB权限后即可使用。
 
-<img width="2400" height="1200" alt="install-v22" src="https://github.com/user-attachments/assets/3e78bce9-8a5c-4151-b992-51d400f09049" />   
-
 ## 兼容性  
 
 软件在小鹏 P7 E28U（SA8295P）焕芯版上测试通过，车机软件版本为天玑XOS 5.10.6.8902  
