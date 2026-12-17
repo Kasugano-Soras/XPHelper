@@ -38,7 +38,7 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 | XOS 6.3及以下 | ✅ | 完整支持 |
 | XOS 5（820A） | ⚠️ | 安装功能暂不可用，其他功能支持 |
 
-软件在小鹏 P7 E28U（SA8295P）焕芯版上测试通过，车机软件版本为天玑XOS 5.10.6.8902
+软件在小鹏 P7 E28U（SA8295P）焕芯版上测试通过，车机软件版本为天玑XOS 5.10.6.8902  
 车友报告在新P7 E29‌ XOS 6.3系统也可正常使用。
 
 理论上支持所有搭载天玑XOS系统的大屏使用  
