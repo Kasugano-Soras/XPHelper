@@ -41,7 +41,7 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 | XOS 5.10及以下（SA8295P） | ✅ | 完整支持 |
 | XOS 5.10及以下（SA8155） | ✅ | 完整支持 |
 | XOS 6.3及以下（SA8295P） | ✅ | 完整支持 |
-| XOS 5（820A） | ⚠️ | 安装功能暂不可用，其他功能支持 |
+| XOS 5（820A） | ⚠️ | 安装功能不可用，其他功能支持 |
 
 ## 功能演示
 
