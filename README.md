@@ -34,7 +34,7 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 
 软件在小鹏 P7 E28U（SA8295P）焕芯版上测试通过，车机软件版本为天玑XOS 5.10.6.8902  车友报告在新P7 E29‌ （SA8295P）XOS 6.3系统上也可正常使用。
 
-理论上支持所有搭载天玑XOS 5系统的大屏使用  
+理论上支持所有搭载天玑XOS系统的大屏使用  
 
 ## 功能演示
 <img width="2400" height="1200" alt="1" src="https://github.com/user-attachments/assets/597e4c1b-a721-41fe-b28c-625cd7b2d12f" />
