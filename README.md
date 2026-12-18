@@ -28,7 +28,7 @@
 am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.intent.action.VIEW   -d "file:///sdcard/Download/XPHelper-2.9.apk"   -t "application/vnd.android.package-archive"   --user 0
 ```
 > `XPHelper-2.9.apk` 替换成实际文件名。
-车机会弹出确认安装选项，选择继续，安装完成后点击打开，根据提示授予ADB权限后即可使用。
+车机会弹出确认安装选项，安装完成后根据提示授予ADB权限后即可使用。
 
 ## 兼容性  
 
