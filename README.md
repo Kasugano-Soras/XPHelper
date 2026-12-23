@@ -41,7 +41,6 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 | XOS 5（820A） | ⚠️ | 安装功能不可用，其他功能支持 |
 
 ## 支持开发
-<img width="1152" height="1152" alt="image" src="https://github.com/user-attachments/assets/feb76b17-68b7-4257-b6ac-042c15840f61" />
 
 ## 免责声明  
 
