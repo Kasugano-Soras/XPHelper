@@ -23,7 +23,7 @@
 
 ## 下载与安装
 
-打开车辆的ADB功能。从 [GitHub Releases](https://github.com/Kasugano-Soras/XPHelper/releases) 下载 APK，放入车机/sdcard/Download/目录，在ADB工具的命令行窗口输入
+打开车辆的ADB功能，启用WIFI调试开关，使用ADB工具连接车机大屏。从 [GitHub Releases](https://github.com/Kasugano-Soras/XPHelper/releases) 下载 APK，放入车机/sdcard/Download/目录，在ADB工具的命令行窗口输入
 ```shell
 am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.intent.action.VIEW   -d "file:///sdcard/Download/XPHelper-2.9.apk"   -t "application/vnd.android.package-archive"   --user 0
 ```
@@ -42,7 +42,6 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 | 车型 | 内部代号 | 支持 | 说明 |
 |------|------|:----:|------|
 | P7 |E28U|  ✅ | 完整支持| 
-| P7 |E28|  ✅ | 完整支持| 
 | P7i |E28A|  ✅ | 完整支持| 
 | 新P7 |E29|  ✅ | 完整支持| 
 
