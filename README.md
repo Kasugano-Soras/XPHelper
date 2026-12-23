@@ -46,9 +46,9 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 | 新P7 |E29|  ✅ | 完整支持| 
 
 ## 请作者喝杯咖啡
-如果鹏友助手让你的车机更好用了，欢迎请开发者喝杯咖啡 ☕
+如果鹏友助手让你的车机更好用了，欢迎请开发者喝杯咖啡 ☕  
 你的支持，是项目持续更新的动力。感谢每一份心意。
-<img width="1152" height="1152" alt="image" src="https://github.com/user-attachments/assets/7fe7d9ad-e415-40f6-ab0c-d34af71809b7" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/7fe7d9ad-e415-40f6-ab0c-d34af71809b7" />
 
 
 ## 免责声明  
