@@ -36,7 +36,8 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 # 实测车型
 | 车型 | 内部代号 | 支持 | 说明 |
 |------|------|:----:|------|
-| P7 |E28U|  ✅ | 完整支持| 
+| P7 |E28|  ✅ | 完整支持| 
+| P7焕芯版 |E28U|  ✅ | 完整支持| 
 | P7i |E28A|  ✅ | 完整支持| 
 | 新P7 |E29|  ✅ | 完整支持| 
 | Mona03 |D01|  ✅ | 完整支持| 
