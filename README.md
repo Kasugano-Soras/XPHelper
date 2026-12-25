@@ -44,6 +44,7 @@ am start -n com.android.packageinstaller/.PackageInstallerActivity  -a android.i
 | P7 |E28U|  ✅ | 完整支持| 
 | P7i |E28A|  ✅ | 完整支持| 
 | 新P7 |E29|  ✅ | 完整支持| 
+| Mona03 |D01|  ✅ | 完整支持| 
 
 ## 请作者喝杯咖啡
 如果鹏友助手让你的车机更好用了，欢迎请开发者喝杯咖啡 ☕  
